@@ -4,96 +4,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الصقر الكاسر</title>
+<meta name="theme-color" content="#090914">
+<title>الصقر الكاسر 🦅</title>
 
 <style>
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 body {
+  margin: 0;
+  padding: 18px;
   background: #090914;
   color: white;
   font-family: Arial, sans-serif;
-  padding: 20px;
 }
 
 .container {
-  max-width: 600px;
+  max-width: 650px;
   margin: auto;
 }
 
 .header {
   text-align: center;
-  padding: 30px 10px;
-  background: linear-gradient(135deg,#241044,#101020);
-  border: 1px solid #7546b9;
-  border-radius: 20px;
-  margin-bottom: 25px;
+  padding: 30px 15px;
+  border-radius: 22px;
+  background: linear-gradient(135deg,#301052,#111020);
+  border: 1px solid #8750c9;
+  margin-bottom: 20px;
 }
 
 .logo {
-  font-size: 48px;
+  font-size: 55px;
 }
 
 h1 {
   color: #c69aff;
-  margin: 12px 0;
+  margin: 12px;
 }
 
 .subtitle {
   color: #aaa;
-  font-size: 13px;
 }
 
 .card {
   background: #151525;
-  border: 1px solid #302747;
-  border-radius: 16px;
+  border: 1px solid #38294e;
+  border-radius: 18px;
   padding: 20px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 h2 {
   color: #c69aff;
-  font-size: 19px;
-  margin-bottom: 18px;
+  font-size: 20px;
 }
 
 label {
   display: block;
-  margin: 15px 0 8px;
-  color: #ddd;
+  margin: 16px 0 8px;
 }
 
 input {
   width: 100%;
-  padding: 14px;
-  border-radius: 10px;
+  padding: 15px;
+  border-radius: 11px;
   border: 1px solid #51416c;
-  background: #0c0c19;
+  background: #0b0b18;
   color: white;
+  font-size: 16px;
   outline: none;
-  font-size: 15px;
 }
 
 button {
   width: 100%;
-  padding: 14px;
-  margin-top: 18px;
+  padding: 15px;
+  border: 0;
+  border-radius: 11px;
   background: linear-gradient(90deg,#873de5,#5421a4);
   color: white;
-  border: none;
-  border-radius: 10px;
   font-size: 16px;
   font-weight: bold;
+  margin-top: 15px;
   cursor: pointer;
 }
 
-button:active {
-  opacity: .8;
+button.secondary {
+  background: #302343;
 }
 
 .stats {
@@ -103,16 +100,16 @@ button:active {
 }
 
 .stat {
-  background: #10101e;
-  padding: 18px 10px;
-  border-radius: 12px;
+  background: #0e0e1b;
+  border-radius: 13px;
+  padding: 17px 8px;
   text-align: center;
 }
 
 .stat strong {
   display: block;
-  font-size: 25px;
   color: #c69aff;
+  font-size: 26px;
   margin-bottom: 8px;
 }
 
@@ -121,16 +118,50 @@ button:active {
   font-size: 13px;
 }
 
-.result {
+.video {
+  background: #0d0d1a;
+  border: 1px solid #44315e;
+  border-radius: 13px;
+  padding: 16px;
+  margin-top: 14px;
+}
+
+.video h3 {
+  color: #d4b4ff;
+}
+
+.video a {
+  color: #bd91ff;
+  word-break: break-all;
+}
+
+.progress {
+  height: 9px;
+  background: #292239;
+  border-radius: 10px;
+  margin: 9px 0 15px;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  background: #a45aff;
+  width: 0%;
+}
+
+.message {
   color: #b8f5c9;
-  margin-top: 15px;
-  font-size: 14px;
+  margin-top: 14px;
+}
+
+.muted {
+  color: #aaa;
+  font-size: 13px;
 }
 
 .footer {
   text-align: center;
   color: #777;
-  font-size: 12px;
   padding: 20px;
 }
 </style>
@@ -140,77 +171,81 @@ button:active {
 
 <div class="container">
 
-  <header class="header">
-    <div class="logo">🦅</div>
-    <h1>الصقر الكاسر</h1>
-    <p class="subtitle">منصة إدارة وتحليل نمو TikTok</p>
-  </header>
+<header class="header">
+  <div class="logo">🦅</div>
+  <h1>الصقر الكاسر</h1>
+  <p class="subtitle">منصة إدارة وتحليل نمو TikTok</p>
+</header>
 
-  <section class="card">
-    <h2>إضافة فيديو جديد</h2>
+<section class="card">
+  <h2>إضافة فيديو جديد</h2>
 
-    <label>رابط فيديو TikTok</label>
-    <input id="videoUrl"
-      type="url"
-      placeholder="ضع رابط الفيديو هنا">
+  <label>رابط فيديو TikTok</label>
+  <input id="videoUrl" type="url"
+  placeholder="https://vt.tiktok.com/...">
 
-    <label>هدف اللايكات اليومي</label>
-    <input id="likeTarget" type="number" min="0" value="30">
+  <label>هدف اللايكات اليومي</label>
+  <input id="likeTarget" type="number" min="0" value="30">
 
-    <label>هدف المشاهدات اليومي</label>
-    <input id="viewTarget" type="number" min="0" value="1000">
+  <label>هدف المشاهدات اليومي</label>
+  <input id="viewTarget" type="number" min="0" value="1000">
 
-    <label>هدف المتابعين اليومي</label>
-    <input id="followerTarget" type="number" min="0" value="10">
+  <label>هدف المتابعين اليومي</label>
+  <input id="followerTarget" type="number" min="0" value="10">
 
-    <button onclick="addVideo()">إضافة الفيديو</button>
+  <button onclick="addVideo()">إضافة الفيديو 🦅</button>
+  <p id="message" class="message"></p>
+</section>
 
-    <p class="result" id="message"></p>
-  </section>
+<section class="card">
+  <h2>لوحة الإحصائيات</h2>
 
-  <section class="card">
-    <h2>لوحة الإحصائيات</h2>
-
-    <div class="stats">
-      <div class="stat">
-        <strong id="likes">0</strong>
-        <span>اللايكات المسجلة</span>
-      </div>
-
-      <div class="stat">
-        <strong id="views">0</strong>
-        <span>المشاهدات المسجلة</span>
-      </div>
-
-      <div class="stat">
-        <strong id="followers">0</strong>
-        <span>المتابعون المسجلون</span>
-      </div>
-
-      <div class="stat">
-        <strong id="videos">0</strong>
-        <span>عدد الفيديوهات</span>
-      </div>
+  <div class="stats">
+    <div class="stat">
+      <strong id="likes">0</strong>
+      <span>اللايكات المسجلة</span>
     </div>
-  </section>
 
-  <section class="card">
-    <h2>الفيديوهات المضافة</h2>
-    <div id="videoList">
-      <p class="subtitle">لم تتم إضافة فيديوهات بعد.</p>
+    <div class="stat">
+      <strong id="views">0</strong>
+      <span>المشاهدات المسجلة</span>
     </div>
-  </section>
 
-  <footer class="footer">
-    © 2026 الصقر الكاسر - جميع الحقوق محفوظة
-  </footer>
+    <div class="stat">
+      <strong id="followers">0</strong>
+      <span>المتابعون المسجلون</span>
+    </div>
+
+    <div class="stat">
+      <strong id="videos">0</strong>
+      <span>الفيديوهات</span>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>الفيديوهات الخاصة بك</h2>
+  <div id="videoList"></div>
+</section>
+
+<footer class="footer">
+  © 2026 الصقر الكاسر
+</footer>
 
 </div>
 
 <script>
-let videoData = JSON.parse(
-  localStorage.getItem("saqrVideos") || "[]"
-);
+let videoData = [];
+
+try {
+  videoData = JSON.parse(
+    localStorage.getItem("saqrVideos") || "[]"
+  );
+
+  if (!Array.isArray(videoData)) videoData = [];
+} catch {
+  videoData = [];
+}
 
 function saveData() {
   localStorage.setItem(
@@ -219,89 +254,183 @@ function saveData() {
   );
 }
 
-function addVideo() {
-  const url = document.getElementById("videoUrl").value.trim();
-  const likeTarget = Number(document.getElementById("likeTarget").value);
-  const viewTarget = Number(document.getElementById("viewTarget").value);
-  const followerTarget = Number(document.getElementById("followerTarget").value);
+function validNumber(value) {
+  return Number.isSafeInteger(value) && value >= 0;
+}
 
+function addVideo() {
+  const input = document.getElementById("videoUrl");
   const message = document.getElementById("message");
 
-  if (!url.startsWith("https://www.tiktok.com/")) {
-    message.textContent = "من فضلك أدخل رابط فيديو TikTok صحيح.";
+  let url = input.value.trim().replace(/^\/+(?=https?:\/\/)/i, "");
+
+  let parsed;
+
+  try {
+    parsed = new URL(url);
+  } catch {
+    message.textContent = "رابط الفيديو غير صحيح.";
     return;
   }
 
-  if ([likeTarget, viewTarget, followerTarget].some(
-    n => !Number.isSafeInteger(n) || n < 0
-  )) {
-    message.textContent = "أدخل أهدافاً صحيحة.";
+  if (
+    parsed.protocol !== "https:" ||
+    !/(^|\.)tiktok\.com$/i.test(parsed.hostname)
+  ) {
+    message.textContent = "أدخل رابط TikTok صحيح.";
+    return;
+  }
+
+  const likes = Number(document.getElementById("likeTarget").value);
+  const views = Number(document.getElementById("viewTarget").value);
+  const followers = Number(document.getElementById("followerTarget").value);
+
+  if (![likes, views, followers].every(validNumber)) {
+    message.textContent = "تأكد من إدخال أهداف صحيحة.";
     return;
   }
 
   videoData.push({
-    url,
-    likeTarget,
-    viewTarget,
-    followerTarget,
-    likes: 0,
-    views: 0,
-    followers: 0
+    id: Date.now(),
+    url: parsed.href,
+    targets: {
+      likes,
+      views,
+      followers
+    },
+    actual: {
+      likes: 0,
+      views: 0,
+      followers: 0
+    }
   });
 
   saveData();
   render();
 
-  document.getElementById("videoUrl").value = "";
+  input.value = "";
   message.textContent = "تمت إضافة الفيديو بنجاح 🦅";
+}
+
+function updateStats(id, type, value) {
+  const video = videoData.find(v => v.id === id);
+
+  if (!video || !["likes", "views", "followers"].includes(type)) {
+    return;
+  }
+
+  const number = Number(value);
+
+  if (!validNumber(number)) {
+    alert("أدخل رقماً صحيحاً.");
+    render();
+    return;
+  }
+
+  video.actual[type] = number;
+
+  saveData();
+  render();
+}
+
+function createElement(tag, text, className) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+
+  if (className) el.className = className;
+
+  return el;
 }
 
 function render() {
   const list = document.getElementById("videoList");
+  list.replaceChildren();
 
-  list.innerHTML = "";
-
-  let likes = 0;
-  let views = 0;
-  let followers = 0;
+  let totalLikes = 0;
+  let totalViews = 0;
+  let totalFollowers = 0;
 
   videoData.forEach((video, index) => {
-    likes += video.likes;
-    views += video.views;
-    followers += video.followers;
+    const actual = video.actual || {
+      likes: 0,
+      views: 0,
+      followers: 0
+    };
 
-    const item = document.createElement("div");
-    item.className = "stat";
-    item.style.marginBottom = "12px";
+    totalLikes += actual.likes;
+    totalViews += actual.views;
+    totalFollowers += actual.followers;
 
-    const title = document.createElement("p");
-    title.textContent = "فيديو رقم " + (index + 1);
+    const card = document.createElement("div");
+    card.className = "video";
+
+    card.appendChild(
+      createElement("h3", "🦅 فيديو رقم " + (index + 1))
+    );
 
     const link = document.createElement("a");
     link.href = video.url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "فتح الفيديو";
-    link.style.color = "#c69aff";
+    card.appendChild(link);
 
-    const details = document.createElement("p");
-    details.style.color = "#aaa";
-    details.style.marginTop = "12px";
-    details.textContent =
-      "هدف اللايكات: " + video.likeTarget +
-      " | المشاهدات: " + video.viewTarget;
+    const fields = [
+      ["likes", "اللايكات", "هدف اللايكات"],
+      ["views", "المشاهدات", "هدف المشاهدات"],
+      ["followers", "المتابعين", "هدف المتابعين"]
+    ];
 
-    item.append(title, link, details);
-    list.appendChild(item);
+    fields.forEach(([key, label, targetLabel]) => {
+      const target = video.targets[key];
+      const current = actual[key] || 0;
+      const percentage = target > 0
+        ? Math.min(100, current / target * 100)
+        : 0;
+
+      card.appendChild(
+        createElement("p", label + ": " + current)
+      );
+
+      card.appendChild(
+        createElement("p", targetLabel + ": " + target, "muted")
+      );
+
+      const bar = document.createElement("div");
+      bar.className = "progress";
+
+      const fill = document.createElement("div");
+      fill.style.width = percentage + "%";
+
+      bar.appendChild(fill);
+      card.appendChild(bar);
+
+      const input = document.createElement("input");
+      input.type = "number";
+      input.min = "0";
+      input.value = current;
+      input.placeholder = "تحديث العدد الحقيقي";
+
+      const button = createElement("button", "تحديث " + label);
+
+      button.addEventListener("click", () => {
+        updateStats(video.id, key, input.value);
+      });
+
+      card.appendChild(input);
+      card.appendChild(button);
+    });
+
+    list.appendChild(card);
   });
 
-  if (videoData.length === 0) {
+  if (!videoData.length) {
     list.textContent = "لم تتم إضافة فيديوهات بعد.";
   }
 
-  document.getElementById("likes").textContent = likes;
-  document.getElementById("views").textContent = views;
-  document.getElementById("followers").textContent = followers;
+  document.getElementById("likes").textContent = totalLikes;
+  document.getElementById("views").textContent = totalViews;
+  document.getElementById("followers").textContent = totalFollowers;
   document.getElementById("videos").textContent = videoData.length;
 }
 
