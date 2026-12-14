@@ -1,0 +1,14 @@
+
+{
+  "name": "الصقر الكاسر",
+  "short_name": "الصقر",
+  "description": "منصة إدارة وتحليل نمو TikTok",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090914",
+  "theme_color": "#151525",
+  "orientation": "portrait",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
